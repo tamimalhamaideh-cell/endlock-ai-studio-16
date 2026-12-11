@@ -1,0 +1,6 @@
+{
+  "name": "Blank React Shell",
+  "description": "A clean React, Vite, and Tailwind CSS starter shell ready for custom project files.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
